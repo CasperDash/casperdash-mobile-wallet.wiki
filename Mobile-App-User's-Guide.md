@@ -12,6 +12,8 @@
 
 * Staking 
 
-## NFT
+* NFT
 
-* View NFT
+## Others
+
+* Delete the account
