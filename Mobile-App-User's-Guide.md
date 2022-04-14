@@ -6,7 +6,7 @@
 
 ## Main Features
 
-* View Mode
+* [View Mode](https://github.com/CasperDash/casperdash-mobile-wallet/wiki/View-Mode)
 
 * Connect with Ledger 
 
