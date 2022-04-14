@@ -1,18 +1,17 @@
 # Table of contents
 
-1. Introduction
+## Introduction
 
-1.1 How to install Casper Wallet Mobile App
+*  How to install Casper Wallet Mobile App
 
-2. Main Features
+## Main Features
 
-2.1 View Mode
+* View Mode
 
-2.2 Connect with Ledger 
+* Connect with Ledger 
 
-2.3 Staking 
+* Staking 
 
-3. NFT
+## NFT
 
-1.1 View NFT
-
+* View NFT
