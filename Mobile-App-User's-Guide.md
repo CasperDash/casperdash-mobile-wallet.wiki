@@ -2,7 +2,7 @@
 
 ## Introduction
 
-*  How to install Casper Wallet Mobile App
+*  [How to install CasperDash Mobile Wallet App](https://github.com/CasperDash/casperdash-mobile-wallet/wiki/How-to-install-Casper-Wallet-Mobile-App)
 
 ## Main Features
 
