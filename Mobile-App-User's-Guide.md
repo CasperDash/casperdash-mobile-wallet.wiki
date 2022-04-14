@@ -8,7 +8,7 @@
 
 * [View Mode](https://github.com/CasperDash/casperdash-mobile-wallet/wiki/View-Mode)
 
-* Connect with Ledger 
+* [Connect with Ledger](https://github.com/CasperDash/casperdash-mobile-wallet/wiki/Connect-with-Ledger-(WIP))
 
 * Staking 
 
