@@ -10,7 +10,7 @@
 
 * [Connect with Ledger](https://github.com/CasperDash/casperdash-mobile-wallet/wiki/Connect-with-Ledger-(WIP))
 
-* Staking 
+* [Staking](https://github.com/CasperDash/casperdash-mobile-wallet/wiki/Staking) 
 
 * NFT
 
