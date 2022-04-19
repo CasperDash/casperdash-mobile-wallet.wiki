@@ -1,0 +1,1 @@
+In this tutorial, we will guide you to stake our CSPR via CasperDash mobile wallet.
